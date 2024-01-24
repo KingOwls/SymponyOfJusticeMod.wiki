@@ -1,0 +1,2 @@
+Welcome to the SymponyOfJusticeMod wiki!
+Se planteara un conjunto de mods los cuales incluso se planteara los requerimientos, actividades planificacion y demas, se aspira a que tome 1 año en su diseño y todas las cosas por actuar, denotando las limtaintes, ideales y actividades de todo lo que se puede capacitar.
